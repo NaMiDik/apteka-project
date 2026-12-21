@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+# Environment variables
+.env
+# IDE files
+.vscode/
+.idea/
+*.swp
+# OS files
+.DS_Store
+Thumbs.db
+# Build files
+build/
+dist/
+*.log
